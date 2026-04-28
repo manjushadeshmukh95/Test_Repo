@@ -1,0 +1,11 @@
+name: Simple CI Example
+
+on: push   # Trigger
+
+jobs:
+  say-hello:        # Job name
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print message
+        run: echo "Hello, CI is working!"
